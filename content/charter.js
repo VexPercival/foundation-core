@@ -2,7 +2,7 @@
 const CHARTER = [
   {num:"I", title:"General Rights",
    preamble:true,
-   intro:"The following rights shall be afforded to all members of the organization, regardless of rank, position, department, or tenure. These rights shall be protected and upheld by the Ethics Committee.",
+   intro:"The following rights shall be afforded to all members of the organization, regardless of clearance, position, or department. These rights shall be protected and upheld by the Ethics Committee.",
    items:[
      {id:"1.1", title:"Right to Free Speech", text:"All members shall have the right to express their opinions, concerns, and beliefs without unreasonable censorship, intimidation, or punishment."},
      {id:"1.2", title:"Right to Freedom of Expression", text:"All members shall have the right to express themselves freely, provided such expression does not violate established organizational regulations or infringe upon the rights of others."},
