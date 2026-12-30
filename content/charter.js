@@ -2,7 +2,7 @@
 const CHARTER = [
   {num:"I", title:"General Rights",
    preamble:true,
-   intro:"The following rights shall be afforded to all members of the organization, regardless of clearance, position, or department. These rights shall be protected and upheld by the Ethics Committee.",
+   intro:"The following rights shall be afforded to all members of the Foundation, regardless of clearance, position, or department. These rights shall be protected and upheld by the Ethics Committee.",
    items:[
      {id:"1.1", title:"Right to Free Speech", text:"All members shall have the right to express their opinions, concerns, and beliefs without unreasonable censorship, intimidation, or punishment."},
      {id:"1.2", title:"Right to Freedom of Expression", text:"All members shall have the right to express themselves freely, provided such expression does not violate established organizational regulations or infringe upon the rights of others."},
@@ -14,7 +14,7 @@ const CHARTER = [
    ]},
   {num:"II", title:"Procedural Rights",
    preamble:true,
-   intro:"The following rights shall be afforded to all individuals subject to judicial proceedings, disciplinary hearings, or formal trials. These rights shall ensure fairness, impartiality, and transparency throughout all judicial proceedings.",
+   intro:"The following rights shall be afforded to all individuals subject to judicial proceedings. These rights shall ensure fairness, impartiality, and transparency throughout all judicial proceedings.",
    items:[
      {id:"2.1", title:"Right to Self-Representation", text:"All individuals shall have the right to represent themselves throughout judicial proceedings. No individual shall be required to obtain legal representation, and the absence of a defense attorney shall not prejudice their case."},
      {id:"2.2", title:"Right to a Fair Trial", text:"All individuals shall be entitled to a fair and impartial trial, free from prejudice, discrimination, personal grievances, or undue influence."},

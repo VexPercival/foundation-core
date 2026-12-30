@@ -14,7 +14,7 @@ const provisionRow = (p, pre = "p") => row(p.id, `<a href="#${pre}-${p.id}">${ti
 
 const rightRow = p => `<details class="item"><summary>${row(p.id, title(p), p.title ? "" : `<p class="meta">${p.status || "Status pending"}</p>`)}</summary><div class="body"><p>${v(p.text, "Text for " + p.id)}</p>${p.details ? `<p>${p.details}</p>` : ""}${copy("CoRE Charter §" + p.id).replace("data-copy", `data-hash="r-${p.id}" data-copy`)} <a href="#r-${p.id}">Open full page</a></div></details>`;
 const book = (name, arts, items, pre) => page(name, `<p><button data-all>Expand or collapse all</button></p>` +
-  arts.map(a => `<details><summary>Article ${a.num}: ${a.title}</summary><div>${a.intro ? `<p class="meta">${a.preamble ? "<b>Preamble.</b> " : ""}${a.intro}</p>` : ""}${items.filter(p => p.art === a).map(p => pre === "r" ? rightRow(p) : provisionRow(p, pre)).join("")}</div></details>`).join(""), toc);
+  arts.map(a => `<details><summary>Article ${a.num}: ${a.title}</summary><div>${a.intro ? `<p class="meta">${a.preamble ? "<b>Preamble:</b><br>" : ""}${a.intro}</p>` : ""}${items.filter(p => p.art === a).map(p => pre === "r" ? rightRow(p) : provisionRow(p, pre)).join("")}</div></details>`).join(""), toc);
 
 function right(id) {
   const i = RIGHTS.findIndex(p => p.id === id), p = RIGHTS[i];
